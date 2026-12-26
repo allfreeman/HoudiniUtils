@@ -13,7 +13,7 @@
 │   ├── stock_screen/               # 銘柄スクリーニングツール（準備中）
 │   └── utils/                      # 汎用ユーティリティ置き場
 ├── notes/                          # 技術ノウハウ・手順メモ
-│   ├── houdini_ue5/                # Houdini / UE5 関連
+│   ├── houdini/                    # Houdini 関連
 │   ├── linux_win/                  # Linux / Windows 関連
 │   └── ai_prompts/                 # AI プロンプト・活用メモ
 └── drafts/                         # 下書き・試作置き場
@@ -29,7 +29,7 @@
 
 ## ノウハウ・メモ (`notes/`)
 
-- `notes/houdini_ue5/`: Houdini / Unreal Engine 5 関連のノウハウ・手順メモ
+- `notes/houdini/`: Houdini 関連のノウハウ・手順メモ
 - `notes/linux_win/`: Linux / Windows の設定・運用メモ
 - `notes/ai_prompts/`: AI プロンプトや活用ノウハウ
 
