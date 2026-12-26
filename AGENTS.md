@@ -8,7 +8,7 @@
   - `tools/stock_screen/`: 銘柄スクリーニング関連ツール
   - `tools/utils/`: 汎用ユーティリティ
 - `notes/`: 技術ノウハウ・手順メモ（Markdown）
-  - `notes/houdini_ue5/`: Houdini / Unreal Engine 5 関連メモ
+  - `notes/houdini/`: Houdini 関連メモ
   - `notes/linux_win/`: Linux / Windows 環境構築・運用メモ
   - `notes/ai_prompts/`: AI プロンプト・活用ノウハウ
 - `drafts/`: 書きかけのメモや試作スクリプト置き場
@@ -20,7 +20,7 @@
    - ツールを追加・構成変更したら、ルートの `README.md` の目次も必要に応じて更新すること。
 
 2. **ノウハウ・手順メモの追加ルール**
-   - ノウハウや手順メモは、`notes/` 配下の適切なカテゴリ（`houdini_ue5/`、`linux_win/`、`ai_prompts/` など）に Markdown（`.md`）形式で追加すること。
+   - ノウハウや手順メモは、`notes/` 配下の適切なカテゴリ（`houdini/`、`linux_win/`、`ai_prompts/` など）に Markdown（`.md`）形式で追加すること。
    - 整理前の下書きや試作は `drafts/` に置くこと。
 
 3. **既存ファイルの変更ルール**
